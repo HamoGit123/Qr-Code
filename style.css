@@ -1,0 +1,151 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, #ffffff, #ffffff);
+  color: #134400;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  width: 100%;
+  background: rgba(0,0,0,0.15);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  border-bottom-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+}
+
+.logo-header {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 50%;
+  padding: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.cards-container {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 20px 25px;
+  width: 200px;
+  border-radius: 18px;
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  background-size: 200% 200%;
+}
+
+.card:hover {
+  transform: translateY(-6px) scale(1.05);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.35);
+  background-position: right center;
+}
+
+.card-logo {
+  width: 60px;
+  height: 60px;
+  background: #fff;
+  border-radius: 30%;
+  padding: 6px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+.icon {
+  width: 28px;
+  height: 28px;
+}
+
+.instagram {
+  background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);
+}
+
+.facebook {
+  background: linear-gradient(45deg, #1839f2, #558dff, #064996);
+}
+
+footer {
+  width: 100%;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+  background: rgba(0,0,0,0.1);
+  margin-top: auto;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+
+@media (max-width: 600px) {
+  .logo-header {
+    width: 90px;
+    height: 90px;
+    padding: 8px;
+  }
+
+  .cards-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .card {
+    width: 160px;
+    font-size: 16px;
+    padding: 15px 20px;
+  }
+
+  footer {
+    font-size: 16px;
+    padding: 15px 0;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+  .cards-container {
+    flex-wrap: wrap;
+    gap: 25px;
+  }
+
+  .card {
+    width: 180px;
+    font-size: 17px;
+  }
+}
